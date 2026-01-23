@@ -1,0 +1,103 @@
+/* 전체 컨테이너 */
+.main-container {
+  display: flex;
+  width: 100vw;
+  min-height: 100vh;
+  background-color: #fafafa;
+}
+
+/* 사이드바 */
+.sidebar {
+  width: 70px; /* 사이드바 너비 */
+  background-color: #001529; /* 다크한 네이비 톤 */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+  gap: 30px; /* 아이콘 사이 간격 */
+}
+
+.sidebar-icon {
+  font-size: 24px;
+  cursor: pointer;
+  color: #8a8a8a;
+  padding: 10px;
+  text-decoration: none; /* Link의 밑줄 제거 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.sidebar-icon:hover {
+  color: white;
+  transform: scale(1.1);
+}
+
+.sidebar-icon.active {
+  color: white;
+  border: 2px solid #1890ff;
+  border-radius: 50%;
+}
+
+/* 메인 영역 */
+.main-content {
+  flex: 1; /* 남은 공간을 모두 차지 */
+  display: flex;
+  flex-direction: column;
+}
+
+/* 상단 헤더 스타일링 */
+.header {
+  height: 60px;
+  display: flex;
+  justify-content: space-between; /* 양 끝으로 배치 */
+  align-items: center;
+  padding: 0 40px;
+  background-color: white;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.login-btn {
+  padding: 8px 16px;
+  background-color: #1890ff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none; /* Link의 밑줄 제거 */
+  display: inline-block; /* Link가 버튼처럼 보이도록 */
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: #40a9ff;
+}
+
+/* 중앙 내용 정렬 */
+.content-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: rgb(0, 0, 0);
+}
+
+.test-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #42b883;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
